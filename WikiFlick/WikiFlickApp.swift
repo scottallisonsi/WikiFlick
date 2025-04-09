@@ -9,9 +9,21 @@ import SwiftUI
 
 @main
 struct WikiFlickApp: App {
+    @StateObject private var articleViewModel = ArticleViewModel()
+    
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            TabView {
+                DiscoveryView(viewModel: articleViewModel)
+                    .tabItem {
+                        Label("Discover", systemImage: "safari")
+                    }
+                
+                LibraryView(viewModel: articleViewModel)
+                    .tabItem {
+                        Label("Library", systemImage: "book.fill")
+                    }
+            }
         }
     }
 }

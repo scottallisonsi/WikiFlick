@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+
+# Xcode build files
+build/
+DerivedData/
+*.xcworkspace
+*.xcuserdata
+*.xcuserstate
+*.xcodeproj/project.xcworkspace/
+
+# SwiftPM
+/.build/
+/Packages/
+/.swiftpm/xcode/package.xcworkspace/
+
+# CocoaPods
+Pods/
+
+# Temporary files
+*.swp
+*.lock
